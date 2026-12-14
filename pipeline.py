@@ -86,7 +86,6 @@ def classify_eligibility_and_normalize(raw_item: dict, profile: dict) -> dict:
         raw_item["eligibility_reason"] = "Could not verify eligibility automatically."
     return raw_item
 
-
 def fetch_from_source(source_name: str, url: str) -> list:
     """Calls TinyFish Agent to collect upcoming hackathons from a single source."""
     headers = {
